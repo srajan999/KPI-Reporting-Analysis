@@ -10,10 +10,10 @@ regions -> employees (sales reps), regions -> customers, customers/employees -> 
 Built and queried in SQLite (business.db) using only standard SQL - portable to MySQL/Postgres/SQL Server.
 
 DATA SOURCE
-This sandbox cannot reach external data sources, so a synthetic dataset was generated: 900 customers, 18
-sales reps across 5 regions, 140 products across 8 categories, 6,200 orders / ~11,700 line items over 24
-months. Patterns are realistic (growing order volume, seasonality, ~12% return/cancellation rate) but
-figures are illustrative, not a real company's data.
+A synthetic dataset was generated for this project: 900 customers, 18 sales reps across 5 regions, 140
+products across 8 categories, 6,200 orders / ~11,700 line items over 24 months. Patterns are realistic
+(growing order volume, seasonality, ~12% return/cancellation rate) but figures are illustrative, not a
+real company's data.
 
 SQL TECHNIQUES DEMONSTRATED (see analysis.sql)
 - 5-table JOIN to build a single order-line-revenue view (the reporting 'grain')
